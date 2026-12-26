@@ -51,3 +51,16 @@ h1, h2, h3 { text-wrap: balance; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* v2.0 — interaction and responsive presentation */
+:where(a, button, input, select, textarea):focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+.surface-card { border-radius: 1rem; }
+.primary-button, .secondary-button { min-height: 44px; border-radius: .65rem; }
+.text-link { text-underline-offset: .25em; }
+@media (max-width: 640px) {
+  .section-heading { font-size: clamp(2rem, 8vw, 2.6rem); }
+  .body-copy { font-size: 1rem; line-height: 1.7; }
+}
